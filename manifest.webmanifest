@@ -1,0 +1,21 @@
+{
+  "name": "Megazine Studio",
+  "short_name": "Megazine",
+  "description": "Official portal for Megazine Studio Android apps (PixelTools v2.1 & FolioCraft v1.0.0) by Fauzan Nuralinsky.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090C11",
+  "theme_color": "#090C11",
+  "icons": [
+    {
+      "src": "/assets/foliocraft-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/pixeltools-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

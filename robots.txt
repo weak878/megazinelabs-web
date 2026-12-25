@@ -7,4 +7,7 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://megazinelabs.my.id/sitemap.xml
