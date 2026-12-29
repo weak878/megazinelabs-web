@@ -1,0 +1,44 @@
+# Megazine Studio (MegazineLabs)
+
+> Independent Android & Web software studio founded by Fauzan Nuralinsky. Focused on lightweight, ad-free, offline-first mobile utilities and productivity applications published officially on Appteka.
+
+- Website: https://megazinelabs.my.id/
+- Founder & Developer: Fauzan Nuralinsky
+- Contact: fauzannuralinsky@gmail.com
+- Store Profile: https://appteka.store/profile/600715
+- Support: https://paypal.me/pixeltools
+
+## Published Android Applications
+
+- **PixelTools v2.1** (`com.pixeltools.id.app`, 4.12 MB, Android 7.0+): Retro pixel-art utility toolkit with 110 tools across 8 categories (97 offline + 13 online), built-in 3-track 8-bit chiptune BGM player, 16x16 pixel art editor, 118-element periodic table, 6 color themes, 4 languages, and 16 unlockable badges.
+  - Official Appteka Download: https://appteka.store/app/cbfr346031?from=profile&ret=%2Fprofile%2F600715
+  - Documentation: https://megazinelabs.my.id/docs/pixeltools/
+
+- **FolioCraft v1.0.0** (`com.megazine.folio`, 5.5 MB, Android 7.0+): Offline-first 5-tab mobile productivity and business document suite with Markdown Smart Notes, 6 live A4 CV templates, bundled offline Liberation editorial fonts, Cover Letter builder, Invoice Pro, Official Receipt (Kwitansi with automatic Terbilang), Project Proposal builder, Digital Business Card (vCard), Cashflow Tracker, Digital Signature Pad, Focus Timer with offline WAV ambient soundscapes, Offline Career Playbook, and native Android ISO_A4 PDF export.
+  - Official Appteka Download: https://appteka.store/app/965r351824?from=profile&ret=%2Fprofile%2F600715
+  - Documentation: https://megazinelabs.my.id/docs/foliocraft/
+
+## In-Depth Articles & Tutorials (`/articles/`)
+
+- [Articles Hub](https://megazinelabs.my.id/articles/)
+- [ATS-Friendly & Modern Resume Guide](https://megazinelabs.my.id/articles/panduan-cv-ats-2026/)
+- [Freelance Invoice & Official Receipt Guide](https://megazinelabs.my.id/articles/cara-membuat-invoice-dan-kwitansi-freelance/)
+- [Offline-First Architecture & Local Privacy](https://megazinelabs.my.id/articles/mengenal-teknologi-offline-first-dan-privasi-data/)
+- [Mastering Markdown & Cornell Notes](https://megazinelabs.my.id/articles/tutorial-markdown-produktif-untuk-catatan-kerja/)
+- [16x16 Pixel Art & 8-Bit Chiptune Synthesis](https://megazinelabs.my.id/articles/eksplorasi-seni-pixel-art-dan-musik-chiptune-8bit/)
+- [JSON, YAML, Regex, Base64 & Linux CHMOD Guide](https://megazinelabs.my.id/articles/alat-developer-wajib-json-yaml-regex-base64-chmod/)
+- [2x25 Deep Writing Sprint & WAV Soundscapes](https://megazinelabs.my.id/articles/metode-deep-work-dan-focus-soundscape-menulis/)
+- [Android APK Security & v1/v2/v3 Signing](https://megazinelabs.my.id/articles/panduan-lengkap-keamanan-apk-android-signing-v1-v2-v3/)
+- [Digital Business Card vCard & Client Outreach](https://megazinelabs.my.id/articles/kartu-nama-digital-vcard-dan-branding-studio/)
+- [Daily Cashflow & Monthly PDF Ledgers](https://megazinelabs.my.id/articles/panduan-kas-keuangan-harian-freelance-dan-umkm/)
+
+## Key Portal Pages
+
+- [Home](https://megazinelabs.my.id/)
+- [Apps Catalog & Comparison](https://megazinelabs.my.id/apps/)
+- [About Fauzan Nuralinsky & Megazine Studio](https://megazinelabs.my.id/about/)
+- [Documentation Hub](https://megazinelabs.my.id/docs/)
+- [Interactive Web Tools Sandbox](https://megazinelabs.my.id/playground/)
+- [Privacy Policy](https://megazinelabs.my.id/privacy/)
+- [Terms of Service](https://megazinelabs.my.id/terms/)
+- [Contact & FAQ](https://megazinelabs.my.id/contact/)

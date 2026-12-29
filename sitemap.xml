@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://megazinelabs.my.id/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,8 +16,8 @@
     </image:image>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/apps</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/apps/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -30,74 +30,140 @@
     </image:image>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/docs/pixeltools</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/articles/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/articles/panduan-cv-ats-2026/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/docs/foliocraft</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://megazinelabs.my.id/articles/cara-membuat-invoice-dan-kwitansi-freelance/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/about</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/articles/mengenal-teknologi-offline-first-dan-privasi-data/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/docs</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/articles/tutorial-markdown-produktif-untuk-catatan-kerja/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/articles/eksplorasi-seni-pixel-art-dan-musik-chiptune-8bit/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/articles/alat-developer-wajib-json-yaml-regex-base64-chmod/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/articles/metode-deep-work-dan-focus-soundscape-menulis/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/articles/panduan-lengkap-keamanan-apk-android-signing-v1-v2-v3/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/articles/kartu-nama-digital-vcard-dan-branding-studio/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/articles/panduan-kas-keuangan-harian-freelance-dan-umkm/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/docs/pixeltools/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/docs/foliocraft/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/about/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://megazinelabs.my.id/docs/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/playground</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/playground/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/design-system</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/design-system/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/guides/architecture</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/guides/architecture/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/guides/release</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/guides/release/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/changelog</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/changelog/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/privacy</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/privacy/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/terms</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/terms/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://megazinelabs.my.id/contact</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://megazinelabs.my.id/contact/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
